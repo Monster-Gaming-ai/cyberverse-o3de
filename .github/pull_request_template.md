@@ -1,9 +1,16 @@
-## What does this PR do?
+<!-- Confirm the base is Monster-Gaming-ai/cyberverse-o3de / main before submitting. -->
+## What changes for a creator?
 
-_Please describe your PR. For a bug fix, what was the old behavior, what is the new behavior?_
+Describe the problem, the prior behavior and the new behavior.
 
-_Please add links to any issues, RFCs or other items that are relevant to this PR._
+## How can another contributor verify it?
 
-## How was this PR tested?
+Give the base revision, platform, steps and results. List checks you could not run.
 
-_Please describe any testing performed._
+## What else is affected?
+
+Mention performance, accessibility, compatibility, dependencies, attribution and licenses where relevant. Explain how to revert the change.
+
+## Upstream relevance
+
+Could O3DE benefit from a separate patch? Explain which part. This is a recommendation for the maintainer to consider.
